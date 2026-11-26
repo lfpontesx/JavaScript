@@ -1,0 +1,30 @@
+
+
+body{
+    background-image: linear-gradient(to left, #61abf1 0%, #49297d 74%);
+}
+header{
+    color: #fff;
+    text-align: center;
+    margin: 20px 0;
+}
+section{
+    background-color: #aed6e4;
+    padding: 20px;
+    width: 500px;
+    border-radius: 10px;
+    margin: 0 auto;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.286);
+}
+footer{
+    font-style: italic;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #fffefe;
+}
+
+#flista{
+    width: 30%;
+    margin-top: 10px;
+}
